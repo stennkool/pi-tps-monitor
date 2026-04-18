@@ -1,0 +1,15 @@
+{
+  "name": "@stenn/tps-monitor",
+  "version": "1.0.0",
+  "description": "Minimal tokens-per-second display in pi footer",
+  "keywords": ["pi-package"],
+  "main": "",
+  "scripts": {},
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*"
+  },
+  "pi": {
+    "extensions": ["./tps-monitor.ts"]
+  }
+}
